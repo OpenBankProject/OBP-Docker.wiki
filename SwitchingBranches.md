@@ -1,4 +1,4 @@
-# Enter the container
+## Enter the container
 
 You need the container id, e.g. by checking `ps`
 ```
@@ -21,7 +21,7 @@ root@5daeadd895cd:/#
 ```
 
 
-# Switch branch
+## Switch branch
 
 Now change to the directory of the OBP service you want to switch the branch to:
 ```
@@ -39,7 +39,7 @@ root@5daeadd895cd:/opt/OBP/Social-Finance# ./mvn.sh clean && ./mvn.sh compile
 ```
 
 
-# Restart the service - maybe
+## Restart the service - maybe
 
 Usually jetty realises the code change and restarts automatically. If it doesn't, you can tell supervisor manually to restart the service.
 ```
@@ -50,7 +50,7 @@ Finally point your browser at the service, e.g. http://localhost:8081/ .
 
 
 
-# Troubleshooting
+## Troubleshooting
 
 If things don't work, the supervisor log files in `/var/log/supervisor` might help, e.g.
 ```
