@@ -42,6 +42,7 @@ Although things might already work now, it's probably safer to clean the code ba
 ```
 root@5daeadd895cd:/opt/OBP/Social-Finance# ./mvn.sh clean && ./mvn.sh compile
 ```
+This might take a while, depending on your machine.
 
 
 ## Restart the service - maybe
