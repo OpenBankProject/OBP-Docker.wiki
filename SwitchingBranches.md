@@ -33,7 +33,7 @@ Next you switch the branch and pull the latest code
 root@5daeadd895cd:/opt/OBP/Social-Finance# git checkout 2015-11-design && git pull
 ```
 
-Afterwards you need to clean the code base and (re)compile:
+Although things might already work now, it's probably safer to clean the code base and (re)compile afterwards:
 ```
 root@5daeadd895cd:/opt/OBP/Social-Finance# ./mvn.sh clean && ./mvn.sh compile
 ```
@@ -41,12 +41,12 @@ root@5daeadd895cd:/opt/OBP/Social-Finance# ./mvn.sh clean && ./mvn.sh compile
 
 # Restart the service - maybe
 
-Usually jetty realises the code change and restarts automatically. If it doesn't you can tell supervisor manually to restart the service.
+Usually jetty realises the code change and restarts automatically. If it doesn't, you can tell supervisor manually to restart the service.
 ```
 root@5daeadd895cd:/opt/OBP/Social-Finance# supervisorctl restart Social-Finance 
 ```
 
-Finally point yout browser at the service, e.g. http://localhost:8081/ .
+Finally point your browser at the service, e.g. http://localhost:8081/ .
 
 
 
