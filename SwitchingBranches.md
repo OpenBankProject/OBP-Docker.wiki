@@ -1,3 +1,8 @@
+## Motivation
+
+There might be the time when a Docker image with the latest code changes is not available or you need to check on a different branch of an OBP service. This page will explain how you can accomplish that.
+
+
 ## Enter the container
 
 You need the container id, e.g. by checking `ps`
